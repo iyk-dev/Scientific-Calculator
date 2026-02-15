@@ -1,0 +1,40 @@
+*{
+    background-color: bisque;
+}
+
+#numbers>button{
+    background-color: aquamarine;
+    height: 30px;
+    width: 40px
+}
+
+#operators>button{
+    background-color: cadetblue;
+    height: 30px;
+    width: 40px;
+}
+
+#advanced>button{
+    background-color: lightskyblue;
+    height: 30px;
+    width: 40px;
+}
+
+button{
+    margin: 5px;
+    border-radius: 5px;
+}
+
+#output {
+    height: 20px;
+    width: 50px;
+    border-radius: 10px;
+}
+
+#input {
+    height: 50px;
+    width: 250px;
+    border-radius: 12.5px;
+    text-align: center;
+    border-color: black;
+}
