@@ -79,7 +79,61 @@ document.getElementById("add").onclick = function() {
     document.getElementById("input").textContent = input
     console.log('you just clicked addition operator')
 }
-
+document.getElementById("subtract").onclick = function() {
+    input += ' - '
+    document.getElementById("input").textContent = input
+    console.log('you just clicked subtraction operator')
+}
+document.getElementById("multiply").onclick = function() {
+    input += ' * '
+    document.getElementById("input").textContent = input
+    console.log('you just clicked multiplication operator')
+}
+document.getElementById("divide").onclick = function() {
+    input += ' / '
+    document.getElementById("input").textContent = input
+    console.log('you just clicked division operator')
+}
+document.getElementById("sin").onclick = function() {
+    input += 'sin'
+    document.getElementById("input").textContent = input
+    console.log('you just clicked sin operator')
+}
+document.getElementById("tan").onclick = function() {
+    input += 'tan '
+    document.getElementById("input").textContent = input
+    console.log('you just clicked tan operator')
+}
+document.getElementById("cos").onclick = function() {
+    input += 'cos'
+    document.getElementById("input").textContent = input
+    console.log('you just clicked cos operator')
+}
+document.getElementById("square").onclick = function() {
+    input += ' ^ 2 '
+    document.getElementById("input").textContent = input
+    console.log('you just clicked square operator')
+}
+document.getElementById("cube").onclick = function() {
+    input += ' ^ 3 '
+    document.getElementById("input").textContent = input
+    console.log('you just clicked cube operator')
+}
+document.getElementById("raiseToPowerOf").onclick = function() {
+    input += ' ^ '
+    document.getElementById("input").textContent = input
+    console.log('you just clicked addition operator')
+}
+document.getElementById("pi").onclick = function() {
+    input += ' PI '
+    document.getElementById("input").textContent = input
+    console.log('you just clicked PI operator')
+}
+document.getElementById("percent").onclick = function() {
+    input += ' % '
+    document.getElementById("input").textContent = input
+    console.log('you just clicked percentage operator')
+}
 document.getElementById("equalsOperator").onclick = function() {
     try {
     let answer = eval(input)

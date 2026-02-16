@@ -23,12 +23,18 @@
 button{
     margin: 5px;
     border-radius: 5px;
+    font-family: monospace;
 }
 
 #output {
-    height: 20px;
-    width: 50px;
+    height: 30px;
+    width: 100px;
     border-radius: 10px;
+    font-family: monospace;
+    border-color: black;
+    border-style: solid;
+    text-decoration: solid;
+    text-align: center;
 }
 
 #input {
@@ -37,4 +43,9 @@ button{
     border-radius: 12.5px;
     text-align: center;
     border-color: black;
+    font-family: monospace;
+    border-style: solid;
+}
+div {
+    margin: 10px;
 }
