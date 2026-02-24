@@ -1,51 +1,168 @@
-*{
-    background-color: bisque;
-}
-
-#numbers>button{
-    background-color: aquamarine;
-    height: 30px;
-    width: 40px
-}
-
-#operators>button{
-    background-color: cadetblue;
-    height: 30px;
-    width: 40px;
-}
-
-#advanced>button{
-    background-color: lightskyblue;
-    height: 30px;
-    width: 40px;
-}
-
-button{
-    margin: 5px;
-    border-radius: 5px;
-    font-family: monospace;
-}
-
-#output {
-    height: 30px;
-    width: 100px;
-    border-radius: 10px;
-    font-family: monospace;
-    border-color: black;
-    border-style: solid;
-    text-decoration: solid;
-    text-align: center;
+/* Center everything on the screen */
+body {
+    background-color: #f3f4f6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 #input {
-    height: 50px;
-    width: 250px;
-    border-radius: 12.5px;
-    text-align: center;
-    border-color: black;
-    font-family: monospace;
-    border-style: solid;
+    width: 90%;
+    max-width: 800px; /* Made wider for horizontal layout */
+    min-height: 30px;
+    background-color: #1e1e1e;
+    color: #9ca3af;
+    text-align: right;
+    padding: 20px 20px 5px 20px;
+    font-size: 1.2rem;
+    border-radius: 15px 15px 0 0;
+    box-sizing: border-box;
+    word-wrap: break-word;
 }
-div {
-    margin: 10px;
+
+#output {
+    width: 90%;
+    max-width: 800px; /* Made wider for horizontal layout */
+    min-height: 60px;
+    background-color: #1e1e1e;
+    color: #ffffff;
+    text-align: right;
+    padding: 5px 20px 20px 20px;
+    font-size: 2.5rem;
+    font-weight: bold;
+    box-sizing: border-box;
+    word-wrap: break-word;
+    border-bottom: 2px solid #333;
+}
+
+
+
+#container {
+    width: 90%;
+    max-width: 800px; /* Matches screens */
+    background-color: #1e1e1e;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 0 0 15px 15px;
+    
+    /* This changes the layout from vertical to horizontal */
+    display: flex;
+    flex-direction: row; 
+    gap: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Give all 3 sections exactly equal horizontal space */
+#numbers, #advanced, #operators {
+    flex: 1; 
+    display: grid;
+    gap: 10px;
+}
+
+/* Numbers Block: 3 columns */
+#numbers {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* Make the zero button stretch nicely across the bottom row */
+#btn0 {
+    grid-column: span 3;
+}
+
+/* Advanced Block: 3 columns */
+#advanced {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* Operators Block: 2 columns */
+#operators {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+/* Make the equals button span across both columns neatly at the top */
+#equalsOperator {
+    grid-column: span 2;
+    background-color: #10b981 !important;
+    color: white !important;
+}
+
+#equalsOperator:hover {
+    background-color: #059669 !important;
+}
+
+
+/* GENERAL BUTTON STYLING */
+
+button {
+    background-color: #333333;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #4b4b4b;
+}
+
+/* Advanced buttons get a blue-gray color */
+#advanced button {
+    background-color: #2c3e50;
+    font-size: 1.1rem;
+}
+
+#advanced button:hover {
+    background-color: #34495e;
+}
+
+/* Operators get an orange color */
+#operators button {
+    background-color: #f59e0b;
+    color: #111;
+    font-weight: bold;
+}
+
+#operators button:hover {
+    background-color: #d97706;
+}
+
+/* Red colored buttons for clear and delete */
+#clear, #backSpace {
+    background-color: #ef4444 !important;
+    color: white !important;
+}
+
+#clear:hover, #backSpace:hover {
+    background-color: #dc2626 !important;
+}
+
+/* mobile responsiveness */
+@media (max-width: 768px) {
+    #container {
+        /* Switches back to vertical layout on screens smaller than 768px */
+        flex-direction: column; 
+        gap: 15px;
+    }
+
+    #input, #output, #container {
+        /* Makes it take up slightly more of the screen width on phones */
+        width: 75%;
+    }
+
+    /* Make operators grid horizontal on mobile to save vertical space */
+    #operators {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    /* Adjust the equals button to span 4 columns when in mobile view */
+    #equalsOperator {
+        grid-column: span 4;
+    }
 }
